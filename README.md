@@ -1,10 +1,10 @@
 # sfp-holder
 3D-printable holders for SFPs and QSFPs
 
+These are designed to hold SFPs so that there's enough room for a human with a handheld barcode scanner to read the barcodes on any SFP in any row.  These are obviously not a good solution for high-density situations, look elsewhere for that use case.
+
 Mount these facing at least slightly upwards.  (Around 85° from vertical, i.e. *almost* sideways, works well for me.)
 Mounting these downward and expecting them to hold your optics may result in severe dissapointment.
-
-These are designed to hold SFPs so that there's enough room for a human with a handheld barcode scanner to read the barcodes on any SFP in any row.  These are obviously not a good solution for high-density situations, look elsewhere for that use case.
 
 # Licensing
 For CC license compliance, you may credit any of:
