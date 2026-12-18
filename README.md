@@ -8,9 +8,9 @@ These are designed to hold SFPs so that there's enough room for a human with a h
 
 # Licensing
 For CC license compliance, you may credit any of:
-* Adam Thompson (who paid for the work), or
-* MBNog (the designated steward of these files), or
-* Edward van Zyl (who turned Adam's concept into reality), or
+* [Adam Thompson](mailto:athompso@athompso.net) (who paid for the work), or
+* [MBNog](https://github.com/mbnog) (the designated steward of these files), or
+* [Edward van Zyl](mailto:edward@d3d.ca) (who turned Adam's concept into reality), or
 * [D3D.ca](https://D3D.ca) (Ed's company, that did the printing, shipping, billing, etc.).
 
 The preferred attribution is [D3D.ca], as seen/shown on the design.
